@@ -1,5 +1,4 @@
-import {useMemo, useRef, useState} from "react";
-import type {TaskList} from "./types/Task"
+import {useMemo, useRef} from "react";
 import useTasks from "./hooks/useTasks";
 
 function App() {
